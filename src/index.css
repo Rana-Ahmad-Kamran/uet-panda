@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  --color-uet-blue: #1e40af;
+  --color-uet-blue-light: #2563eb;
+  --color-uet-yellow: #facc15;
+  --color-uet-background: #f8fafc;
+  --color-uet-pink: #c2185b;
+  --color-uet-pink-hover: #ad1457;
+  --font-inter: 'Inter', system-ui, sans-serif;
+  --font-geist: 'Geist', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-inter);
+  background-color: var(--color-uet-background);
+  color: #1f2937;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Animations */
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.5s ease-out forwards;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
